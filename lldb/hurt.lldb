@@ -1,0 +1,12 @@
+# Stop the moment the player takes damage, and show where it came from.
+# This script hands control back to you at the first hit. Run it interactively:
+#   codesign -f -s - kengine        # ad-hoc sign a study copy first
+#   lldb -s lldb/hurt.lldb ./kengine
+#   (lldb) run
+# At the stop, 's0' holds the incoming damage and 'x0' points at the simulation.
+breakpoint set --name player_hurt
+# After 'run' stops, try:
+#   register read x0 s0
+#   bt 4
+#   disassemble --name player_hurt
+#   continue     (to the next hit)   or   kill; quit

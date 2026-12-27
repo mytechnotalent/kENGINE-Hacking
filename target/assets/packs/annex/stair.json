@@ -1,0 +1,863 @@
+{
+ "compressionlevel": -1,
+ "height": 12,
+ "infinite": false,
+ "layers": [
+  {
+   "data": [
+    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+    0,1,1,1,1,1,0,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,0,
+    0,1,1,1,1,1,0,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,0,
+    0,1,1,1,1,1,3,1,1,1,1,1,1,4,2,2,2,2,2,2,2,2,2,0,
+    0,1,1,1,1,1,0,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,0,
+    0,1,1,1,1,1,0,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,0,
+    0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,
+    0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,
+    0,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,
+    0,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,
+    0,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,
+    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+   ],
+   "height": 12,
+   "name": "sectors",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 24,
+   "x": 0,
+   "y": 0,
+   "id": 1
+  },
+  {
+   "data": [
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,13,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+    3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+   ],
+   "height": 12,
+   "name": "walls",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 24,
+   "x": 0,
+   "y": 0,
+   "id": 2
+  },
+  {
+   "data": [
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,13,7,
+    7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7
+   ],
+   "height": 12,
+   "name": "floors",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 24,
+   "x": 0,
+   "y": 0,
+   "id": 3
+  },
+  {
+   "data": [
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,
+    11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11
+   ],
+   "height": 12,
+   "name": "ceilings",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 24,
+   "x": 0,
+   "y": 0,
+   "id": 4
+  },
+  {
+   "draworder": "topdown",
+   "name": "sector_defs",
+   "objects": [
+    {
+     "height": 0,
+     "id": 1,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 64.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 3.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 3,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 192.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 1.5
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 4.5
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 6,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 320.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 3
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 9,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 448.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 4
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 1.5
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 4.5
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 17,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 576.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 5
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 20,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 704.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 6
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 1.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 4.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 22,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 832.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 7
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.5
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 3.5
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "type": "objectgroup",
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "id": 5
+  },
+  {
+   "draworder": "topdown",
+   "name": "things",
+   "objects": [
+    {
+     "height": 0,
+     "id": 2,
+     "name": "player_start",
+     "point": true,
+     "rotation": 0,
+     "type": "player_start",
+     "visible": true,
+     "width": 0,
+     "x": 192.0,
+     "y": 192.0
+    },
+    {
+     "height": 0,
+     "id": 4,
+     "name": "enemy_grunt",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_grunt",
+     "visible": true,
+     "width": 0,
+     "x": 1216.0,
+     "y": 320.0
+    },
+    {
+     "height": 0,
+     "id": 5,
+     "name": "enemy_imp",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_imp",
+     "visible": true,
+     "width": 0,
+     "x": 2112.0,
+     "y": 320.0
+    },
+    {
+     "height": 0,
+     "id": 14,
+     "name": "item_health",
+     "point": true,
+     "rotation": 0,
+     "type": "item_health",
+     "visible": true,
+     "width": 0,
+     "x": 2752.0,
+     "y": 448.0
+    },
+    {
+     "height": 0,
+     "id": 15,
+     "name": "item_bullets",
+     "point": true,
+     "rotation": 0,
+     "type": "item_bullets",
+     "visible": true,
+     "width": 0,
+     "x": 320.0,
+     "y": 576.0
+    },
+    {
+     "height": 0,
+     "id": 16,
+     "name": "item_shells",
+     "point": true,
+     "rotation": 0,
+     "type": "item_shells",
+     "visible": true,
+     "width": 0,
+     "x": 1216.0,
+     "y": 576.0
+    },
+    {
+     "height": 0,
+     "id": 23,
+     "name": "item_armor",
+     "point": true,
+     "rotation": 0,
+     "type": "item_armor",
+     "visible": true,
+     "width": 0,
+     "x": 320.0,
+     "y": 1216.0
+    },
+    {
+     "height": 0,
+     "id": 24,
+     "name": "item_rockets",
+     "point": true,
+     "rotation": 0,
+     "type": "item_rockets",
+     "visible": true,
+     "width": 0,
+     "x": 576.0,
+     "y": 1216.0
+    },
+    {
+     "height": 0,
+     "id": 25,
+     "name": "enemy_gunner",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_gunner",
+     "visible": true,
+     "width": 0,
+     "x": 1600.0,
+     "y": 1216.0
+    },
+    {
+     "height": 0,
+     "id": 26,
+     "name": "enemy_hound",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_hound",
+     "visible": true,
+     "width": 0,
+     "x": 2496.0,
+     "y": 1216.0
+    }
+   ],
+   "opacity": 1,
+   "type": "objectgroup",
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "id": 6
+  },
+  {
+   "draworder": "topdown",
+   "name": "linedefs",
+   "objects": [
+    {
+     "height": 0,
+     "id": 7,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 768,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 1
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 8,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 896,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 1
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 10,
+     "name": "lift",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 1664,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 11,
+     "name": "lift",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 1792,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 12,
+     "name": "lift",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 1664,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 13,
+     "name": "lift",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 1664,
+     "y": 512,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 18,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 512,
+     "y": 768,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 3
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 19,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 512,
+     "y": 896,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 3
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 21,
+     "name": "secret",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 512,
+     "y": 960.0,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 7
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0.0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 27,
+     "name": "exit",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 2880.0,
+     "y": 1280,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 3
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0.0,
+       "y": 128
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "type": "objectgroup",
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "id": 7
+  }
+ ],
+ "nextlayerid": 8,
+ "nextobjectid": 28,
+ "orientation": "orthogonal",
+ "properties": [
+  {
+   "name": "schema_version",
+   "type": "int",
+   "value": 1
+  }
+ ],
+ "renderorder": "right-down",
+ "tiledversion": "1.11.0",
+ "tileheight": 128,
+ "tilesets": [
+  {
+   "columns": 4,
+   "firstgid": 1,
+   "image": "../../tiles.png",
+   "imageheight": 512,
+   "imagewidth": 512,
+   "margin": 0,
+   "name": "tiles",
+   "spacing": 0,
+   "tilecount": 16,
+   "tileheight": 128,
+   "tilewidth": 128
+  }
+ ],
+ "tilewidth": 128,
+ "type": "map",
+ "version": "1.10",
+ "width": 24
+}

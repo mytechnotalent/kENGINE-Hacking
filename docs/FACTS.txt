@@ -1,0 +1,67 @@
+# kENGINE Hacking — verified facts (captured on the build machine)
+# Apple Silicon, macOS 27, clang, raylib 6.2. Addresses are from ONE build and
+# will differ per machine/compiler; chapters must teach FINDING, not addresses.
+
+TARGET: target/kengine  (Mach-O 64-bit arm64, ad-hoc signed)
+TEXT SYMBOLS (unstripped): 3515
+DEPENDENCIES (otool -L): 13 system libraries, no Homebrew raylib (static)
+
+SECTIONS (size):
+  __text    0x000eb668
+  __cstring 0x0001df8e
+  __const   0x00009c80 + 0x00002e10
+  __data    0x00000c88
+  __bss     0x006cf8f8
+
+NAMED TARGETS (nm, this build's vaddrs):
+  player_hurt   0x10000a56c
+  sim_tick      0x10000f2a8
+  game_run      0x1000057fc
+  codec_crc     0x100010d6c
+  sane_level    0x10000c298
+  demo_load     0x1000045ec
+  migrate_chain 0x100008a70
+  safepath_file 0x100014a50
+  WEAPONS       0x10011c328 (__const)
+  KINDS         0x10011c3a8 (__const)
+  SKILL_DAMAGE  0x10010cf40 (__const, local)
+
+DETERMINISTIC SELF-CHECK (./kengine --check):
+  campaign: 6 of 6 levels finished in 23826 steps
+  annex: 2 of 2 levels finished in 1944 steps
+  level 1, skill 1: 1728 steps, 8 kills, 100 health
+  exit 0
+
+LLDB (ad-hoc signed): b player_hurt resolves at 0x10000a56c.
+  backtrace at the breakpoint: player_hurt <- enemy_tick <- sim_tick <- selfcheck_play
+  player_hurt disasm: skill index -> SKILL_DAMAGE[skill] -> fmul s0,s0,s1 -> health_damage
+    then orr w8,w8,#0x10 sets the EV_HURT bit (0x10).
+HARDENED RUNTIME (codesign --options runtime): lldb attach is refused
+  ("Not allowed to attach to process").
+UNSIGNED edited copy: killed by the OS; re-sign ad-hoc to run a study copy.
+
+SAVE FORMAT (KENG, version 2), real save = 25951 bytes:
+  0x00 "KENG"; 0x04 u16 version=2; 0x06 u16 flags=0; 0x08 u32 chunks=5
+  0x0c chunk "PLYR"; 0x10 u32 size=127; 0x14 data...
+  PLYR floats: pos.x 0x14, pos.y 0x18, z 0x1c, vz 0x20, yaw 0x24, pitch 0x28,
+    health.hp 0x2c, health.armor 0x30, health.absorb 0x34, cooldown 0x38
+  chunks in order: PLYR WRLD SECT ENTS STAT
+  last 4 bytes: reflected CRC-32, poly 0xEDB88320, over all preceding bytes.
+  real.sav stored CRC a24646fd; kcrc computes a24646fd (match).
+
+FORGE RESULTS (probe = save_read + save_problem):
+  baseline real.sav                 -> ACCEPTED
+  one byte flipped, CRC not fixed    -> REFUSED: This save is damaged
+  hp=9999 with CRC fixed             -> REFUSED: This save cannot come from the game  (sane_level)
+  hp=75  with CRC fixed              -> ACCEPTED
+
+CRACKME (crackme/kengine-crackme, stripped, 3 plants):
+  1 WEAPONS[0].damage  12.0f -> 20.0f   (__const, file off 0x11c338)
+  2 WEAPONS[1].pellets 7     -> 3       (__const, file off 0x11c354)
+  3 player_hurt pain flag: orr w8,w8,#0x10 -> nop (0x1f2003d5) at off 0xa5ac
+  clean   --check: campaign 23826 steps; level 1: 1728 steps, 100 health
+  crackme --check: campaign 30838 steps; level 1: 2200 steps,  92 health; check: ok
+
+RNG (rng.c): LCG, state = state*1664525 + 1013904223; rng_seed sets state=seed.
+SKILL_DAMAGE[3] = {0.5f, 1.0f, 1.5f} (player.c).
+player_hurt(sim_t *s, float damage).

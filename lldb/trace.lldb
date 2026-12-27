@@ -1,0 +1,8 @@
+# Count how often the player is hurt during one self-check, without stopping.
+breakpoint set --name player_hurt
+breakpoint command add --script-type python 1
+print('hurt for', frame.FindRegister('s0').GetValue())
+DONE
+breakpoint modify --auto-continue 1 1
+run
+quit

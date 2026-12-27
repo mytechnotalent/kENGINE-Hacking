@@ -1,0 +1,626 @@
+{
+ "compressionlevel": -1,
+ "height": 9,
+ "infinite": false,
+ "layers": [
+  {
+   "data": [
+    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+    0,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,0,
+    0,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,0,
+    0,1,1,1,1,2,1,1,1,1,1,1,3,1,1,1,1,1,1,0,
+    0,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,0,
+    0,0,0,4,0,0,1,1,1,1,1,1,0,1,1,1,1,1,1,0,
+    0,1,1,1,1,0,1,1,1,1,1,1,0,0,0,0,1,0,0,0,
+    0,1,1,1,1,0,1,1,1,1,1,1,0,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+   ],
+   "height": 9,
+   "name": "sectors",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 20,
+   "x": 0,
+   "y": 0,
+   "id": 1
+  },
+  {
+   "data": [
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,1,1,13,1,1,1,1,1,1,14,1,1,1,1,1,1,1,
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,13,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+    1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+   ],
+   "height": 9,
+   "name": "walls",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 20,
+   "x": 0,
+   "y": 0,
+   "id": 2
+  },
+  {
+   "data": [
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,13,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+   ],
+   "height": 9,
+   "name": "floors",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 20,
+   "x": 0,
+   "y": 0,
+   "id": 3
+  },
+  {
+   "data": [
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,
+    9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9
+   ],
+   "height": 9,
+   "name": "ceilings",
+   "opacity": 1,
+   "type": "tilelayer",
+   "visible": true,
+   "width": 20,
+   "x": 0,
+   "y": 0,
+   "id": 4
+  },
+  {
+   "draworder": "topdown",
+   "name": "sector_defs",
+   "objects": [
+    {
+     "height": 0,
+     "id": 1,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 64.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 3.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 6,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 192.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 9,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 320.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 3
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 14,
+     "name": "sector",
+     "point": true,
+     "rotation": 0,
+     "type": "sector",
+     "visible": true,
+     "width": 0,
+     "x": 448.0,
+     "y": -64.0,
+     "properties": [
+      {
+       "name": "id",
+       "type": "int",
+       "value": 4
+      },
+      {
+       "name": "floor",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "ceil",
+       "type": "float",
+       "value": 0.0
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "type": "objectgroup",
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "id": 5
+  },
+  {
+   "draworder": "topdown",
+   "name": "things",
+   "objects": [
+    {
+     "height": 0,
+     "id": 2,
+     "name": "player_start",
+     "point": true,
+     "rotation": 0,
+     "type": "player_start",
+     "visible": true,
+     "width": 0,
+     "x": 192.0,
+     "y": 192.0
+    },
+    {
+     "height": 0,
+     "id": 3,
+     "name": "enemy_grunt",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_grunt",
+     "visible": true,
+     "width": 0,
+     "x": 1216.0,
+     "y": 320.0
+    },
+    {
+     "height": 0,
+     "id": 4,
+     "name": "enemy_grunt",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_grunt",
+     "visible": true,
+     "width": 0,
+     "x": 2112.0,
+     "y": 320.0
+    },
+    {
+     "height": 0,
+     "id": 5,
+     "name": "item_bullets",
+     "point": true,
+     "rotation": 0,
+     "type": "item_bullets",
+     "visible": true,
+     "width": 0,
+     "x": 448.0,
+     "y": 448.0
+    },
+    {
+     "height": 0,
+     "id": 12,
+     "name": "item_shotgun",
+     "point": true,
+     "rotation": 0,
+     "type": "item_shotgun",
+     "visible": true,
+     "width": 0,
+     "x": 1088.0,
+     "y": 576.0
+    },
+    {
+     "height": 0,
+     "id": 13,
+     "name": "item_health",
+     "point": true,
+     "rotation": 0,
+     "type": "item_health",
+     "visible": true,
+     "width": 0,
+     "x": 1984.0,
+     "y": 576.0
+    },
+    {
+     "height": 0,
+     "id": 17,
+     "name": "enemy_hound",
+     "point": true,
+     "rotation": 0,
+     "type": "enemy_hound",
+     "visible": true,
+     "width": 0,
+     "x": 1088.0,
+     "y": 832.0
+    },
+    {
+     "height": 0,
+     "id": 19,
+     "name": "key_red",
+     "point": true,
+     "rotation": 0,
+     "type": "key_red",
+     "visible": true,
+     "width": 0,
+     "x": 320.0,
+     "y": 960.0
+    }
+   ],
+   "opacity": 1,
+   "type": "objectgroup",
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "id": 6
+  },
+  {
+   "draworder": "topdown",
+   "name": "linedefs",
+   "objects": [
+    {
+     "height": 0,
+     "id": 7,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 640,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 1
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 8,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 768,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 1
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 10,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 1536,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 4
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 11,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 1664,
+     "y": 384,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 4
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 2
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 128
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 15,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 384,
+     "y": 640,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 3
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 16,
+     "name": "door",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 384,
+     "y": 768,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 3
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 18,
+     "name": "exit",
+     "rotation": 0,
+     "type": "",
+     "visible": true,
+     "width": 0,
+     "x": 2048,
+     "y": 832.0,
+     "properties": [
+      {
+       "name": "special",
+       "type": "int",
+       "value": 3
+      },
+      {
+       "name": "tag",
+       "type": "int",
+       "value": 0
+      }
+     ],
+     "polyline": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 128,
+       "y": 0.0
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "type": "objectgroup",
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "id": 7
+  }
+ ],
+ "nextlayerid": 8,
+ "nextobjectid": 20,
+ "orientation": "orthogonal",
+ "properties": [
+  {
+   "name": "schema_version",
+   "type": "int",
+   "value": 1
+  }
+ ],
+ "renderorder": "right-down",
+ "tiledversion": "1.11.0",
+ "tileheight": 128,
+ "tilesets": [
+  {
+   "columns": 4,
+   "firstgid": 1,
+   "image": "../../tiles.png",
+   "imageheight": 512,
+   "imagewidth": 512,
+   "margin": 0,
+   "name": "tiles",
+   "spacing": 0,
+   "tilecount": 16,
+   "tileheight": 128,
+   "tilewidth": 128
+  }
+ ],
+ "tilewidth": 128,
+ "type": "map",
+ "version": "1.10",
+ "width": 20
+}

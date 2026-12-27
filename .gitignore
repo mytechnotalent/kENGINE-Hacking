@@ -1,0 +1,10 @@
+.sand/
+target/build/
+target/kengine
+target/lantern
+*.o
+*.dSYM
+.DS_Store
+crackme/assets/
+tools/kcrc
+target/real.sav
